@@ -6,7 +6,8 @@ const PROJECTS = [
     status: "live",
     description:
       "A full-stack real-time chat app with JWT-secured (cookie-based, refresh-token rotation) authentication. " +
-      "Built for one-to-one and group messaging with in-conversation translation.",
+      "Built with SignalR for one-to-one and group messaging, live presence tracking, and a friend-request system, " +
+      "plus a background service that emails inactive users.",
     tags: ["Angular", "ASP.NET Core", "SignalR", "PostgreSQL", "EF Core", "JWT Auth"],
     repoUrl: "https://github.com/pavankr401/Arlo-Chat",
     liveUrl: "https://arlo-chat-k60i.onrender.com"
