@@ -10,5 +10,16 @@ const PROJECTS = [
     tags: ["Angular", "ASP.NET Core", "SignalR", "PostgreSQL", "EF Core", "JWT Auth"],
     repoUrl: "https://github.com/pavankr401/Arlo-Chat",
     liveUrl: "https://arlo-chat-k60i.onrender.com"
+  },
+  {
+    name: "AI Quiz Validator",
+    status: "in-progress",
+    description:
+      "Real-time multiplayer quiz platform (React, FastAPI, Socket.IO) that auto-generates open-ended questions " +
+      "from an admin-uploaded document. Participants answer live under a timer while a LangGraph agentic pipeline " +
+      "retrieves context via RAG, grades answers against a rubric with self-checking revisions, then ranks the winner.",
+    tags: ["React", "FastAPI", "Socket.IO", "LangGraph", "RAG"],
+    repoUrl: "https://github.com/pavankr401/AI-Quiz-Validator",
+    liveUrl: null
   }
 ];
