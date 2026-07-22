@@ -13,14 +13,14 @@ const PROJECTS = [
     liveUrl: "https://arlo-chat-k60i.onrender.com"
   },
   {
-    name: "AI Quiz Validator",
+    name: "Live Customer Support Co-pilot",
     status: "in-progress",
     description:
-      "Real-time multiplayer quiz platform (React, FastAPI, Socket.IO) that auto-generates open-ended questions " +
-      "from an admin-uploaded document. Participants answer live under a timer while a LangGraph agentic pipeline " +
-      "retrieves context via RAG, grades answers against a rubric with self-checking revisions, then ranks the winner.",
-    tags: ["React", "FastAPI", "Socket.IO", "LangGraph", "RAG"],
-    repoUrl: "https://github.com/pavankr401/AI-Quiz-Validator",
+      "Real-time RAG-powered support co-pilot built on a .NET microservices backend with Angular and SignalR " +
+      "for live agent-facing updates, plus a FastAPI service running a LangGraph agentic pipeline that retrieves " +
+      "relevant knowledge-base context and suggests live reply drafts to support agents as conversations happen.",
+    tags: [".NET", "Microservices", "Angular", "SignalR", "FastAPI", "LangGraph", "RAG"],
+    repoUrl: null,
     liveUrl: null
   }
 ];
